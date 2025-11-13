@@ -7,7 +7,7 @@ import 'dotenv/config';
 const app = express();
 
 app.use(cors({
-    origin: ['http://localhost:5173/','https://my-portfolio-website12.netlify.app/']
+    origin: ['https://my-portfolio-website12.netlify.app/']
 }));
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));

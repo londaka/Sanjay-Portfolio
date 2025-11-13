@@ -14,5 +14,12 @@ connectDB();
 
 app.use("/auth/user", userRouter);
 
+app.get('/', (req, res) => {
+    res.send({
+        activeStatus: true,
+        error: false
+    })
+})
+
 const PORT = process.env.PORT || 8000;
 app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
